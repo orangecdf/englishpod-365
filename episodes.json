@@ -1,0 +1,29 @@
+[
+  {
+    "ep": 1,
+    "title": "Episode 0001",
+    "file": "englishpod_0001pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3",
+    "duration": "00:07:24",
+    "size": 2828157,
+    "pubdate": "2010-01-02T00:00:00+08:00"
+  },
+  {
+    "ep": 2,
+    "title": "Episode 0002",
+    "file": "englishpod_0002pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3",
+    "duration": "00:07:10",
+    "size": 2745868,
+    "pubdate": "2010-01-03T00:00:00+08:00"
+  },
+  {
+    "ep": 3,
+    "title": "Episode 0003",
+    "file": "englishpod_0003pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3",
+    "duration": "00:08:59",
+    "size": 3398823,
+    "pubdate": "2010-01-04T00:00:00+08:00"
+  }
+]

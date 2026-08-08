@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>EnglishPod 365</title>
+    <link>https://github.com/orangecdf/englishpod-365</link>
+    <description>EnglishPod 365 期英语学习播客（Dialogue Practice）</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 08 Aug 2026 07:45:41 +0000</lastBuildDate>
+    <atom:link href="https://orangecdf.github.io/englishpod-365/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>EnglishPod</itunes:author>
+    <itunes:category text="Education"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Episode 0001</title>
+      <description>EnglishPod 0001 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3</guid>
+      <pubDate>Sat, 02 Jan 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3" type="audio/mpeg" length="2828157"/>
+      <itunes:duration>00:07:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0002</title>
+      <description>EnglishPod 0002 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3</guid>
+      <pubDate>Sun, 03 Jan 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3" type="audio/mpeg" length="2745868"/>
+      <itunes:duration>00:07:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0003</title>
+      <description>EnglishPod 0003 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3</guid>
+      <pubDate>Mon, 04 Jan 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3" type="audio/mpeg" length="3398823"/>
+      <itunes:duration>00:08:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
