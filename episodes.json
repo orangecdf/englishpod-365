@@ -4,7 +4,6 @@
     "title": "Episode 0001",
     "file": "englishpod_0001pb.mp3",
     "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3",
-    "duration": "00:07:24",
     "size": 2828157,
     "pubdate": "2010-01-02T00:00:00+08:00"
   },
@@ -13,7 +12,6 @@
     "title": "Episode 0002",
     "file": "englishpod_0002pb.mp3",
     "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3",
-    "duration": "00:07:10",
     "size": 2745868,
     "pubdate": "2010-01-03T00:00:00+08:00"
   },
@@ -22,8 +20,207 @@
     "title": "Episode 0003",
     "file": "englishpod_0003pb.mp3",
     "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3",
-    "duration": "00:08:59",
     "size": 3398823,
     "pubdate": "2010-01-04T00:00:00+08:00"
+  },
+  {
+    "ep": 4,
+    "title": "Episode 0004",
+    "file": "englishpod_0004pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0004pb.mp3",
+    "size": 3579231,
+    "pubdate": "2010-01-05T00:00:00+08:00"
+  },
+  {
+    "ep": 5,
+    "title": "Episode 0005",
+    "file": "englishpod_0005pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0005pb.mp3",
+    "size": 4266034,
+    "pubdate": "2010-01-06T00:00:00+08:00"
+  },
+  {
+    "ep": 6,
+    "title": "Episode 0006",
+    "file": "englishpod_0006pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0006pb.mp3",
+    "size": 4043782,
+    "pubdate": "2010-01-07T00:00:00+08:00"
+  },
+  {
+    "ep": 7,
+    "title": "Episode 0007",
+    "file": "englishpod_0007pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0007pb.mp3",
+    "size": 4220576,
+    "pubdate": "2010-01-08T00:00:00+08:00"
+  },
+  {
+    "ep": 8,
+    "title": "Episode 0008",
+    "file": "englishpod_0008pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0008pb.mp3",
+    "size": 4361967,
+    "pubdate": "2010-01-09T00:00:00+08:00"
+  },
+  {
+    "ep": 9,
+    "title": "Episode 0009",
+    "file": "englishpod_0009pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0009pb.mp3",
+    "size": 4365721,
+    "pubdate": "2010-01-10T00:00:00+08:00"
+  },
+  {
+    "ep": 10,
+    "title": "Episode 0010",
+    "file": "englishpod_0010pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0010pb.mp3",
+    "size": 6084445,
+    "pubdate": "2010-01-11T00:00:00+08:00"
+  },
+  {
+    "ep": 11,
+    "title": "Episode 0011",
+    "file": "englishpod_0011pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0011pb.mp3",
+    "size": 5974345,
+    "pubdate": "2010-01-12T00:00:00+08:00"
+  },
+  {
+    "ep": 12,
+    "title": "Episode 0012",
+    "file": "englishpod_0012pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0012pb.mp3",
+    "size": 5665654,
+    "pubdate": "2010-01-13T00:00:00+08:00"
+  },
+  {
+    "ep": 13,
+    "title": "Episode 0013",
+    "file": "englishpod_0013pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0013pb.mp3",
+    "size": 5373663,
+    "pubdate": "2010-01-14T00:00:00+08:00"
+  },
+  {
+    "ep": 14,
+    "title": "Episode 0014",
+    "file": "englishpod_0014pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0014pb.mp3",
+    "size": 5889492,
+    "pubdate": "2010-01-15T00:00:00+08:00"
+  },
+  {
+    "ep": 15,
+    "title": "Episode 0015",
+    "file": "englishpod_0015pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0015pb.mp3",
+    "size": 5298115,
+    "pubdate": "2010-01-16T00:00:00+08:00"
+  },
+  {
+    "ep": 16,
+    "title": "Episode 0016",
+    "file": "englishpod_0016pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0016pb.mp3",
+    "size": 4744235,
+    "pubdate": "2010-01-17T00:00:00+08:00"
+  },
+  {
+    "ep": 17,
+    "title": "Episode 0017",
+    "file": "englishpod_0017pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0017pb.mp3",
+    "size": 4580139,
+    "pubdate": "2010-01-18T00:00:00+08:00"
+  },
+  {
+    "ep": 18,
+    "title": "Episode 0018",
+    "file": "englishpod_0018pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0018pb.mp3",
+    "size": 4679662,
+    "pubdate": "2010-01-19T00:00:00+08:00"
+  },
+  {
+    "ep": 19,
+    "title": "Episode 0019",
+    "file": "englishpod_0019pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0019pb.mp3",
+    "size": 5018188,
+    "pubdate": "2010-01-20T00:00:00+08:00"
+  },
+  {
+    "ep": 20,
+    "title": "Episode 0020",
+    "file": "englishpod_0020pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0020pb.mp3",
+    "size": 3844114,
+    "pubdate": "2010-01-21T00:00:00+08:00"
+  },
+  {
+    "ep": 21,
+    "title": "Episode 0021",
+    "file": "englishpod_0021pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0021pb.mp3",
+    "size": 4786370,
+    "pubdate": "2010-01-22T00:00:00+08:00"
+  },
+  {
+    "ep": 22,
+    "title": "Episode 0022",
+    "file": "englishpod_0022pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0022pb.mp3",
+    "size": 5204234,
+    "pubdate": "2010-01-23T00:00:00+08:00"
+  },
+  {
+    "ep": 23,
+    "title": "Episode 0023",
+    "file": "englishpod_0023pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0023pb.mp3",
+    "size": 3771860,
+    "pubdate": "2010-01-24T00:00:00+08:00"
+  },
+  {
+    "ep": 24,
+    "title": "Episode 0024",
+    "file": "englishpod_0024pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0024pb.mp3",
+    "size": 4637506,
+    "pubdate": "2010-01-25T00:00:00+08:00"
+  },
+  {
+    "ep": 25,
+    "title": "Episode 0025",
+    "file": "englishpod_0025pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0025pb.mp3",
+    "size": 4225459,
+    "pubdate": "2010-01-26T00:00:00+08:00"
+  },
+  {
+    "ep": 26,
+    "title": "Episode 0026",
+    "file": "englishpod_0026pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0026pb.mp3",
+    "size": 3704932,
+    "pubdate": "2010-01-27T00:00:00+08:00"
+  },
+  {
+    "ep": 27,
+    "title": "Episode 0027",
+    "file": "englishpod_0027pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0027pb.mp3",
+    "size": 3610107,
+    "pubdate": "2010-01-28T00:00:00+08:00"
+  },
+  {
+    "ep": 28,
+    "title": "Episode 0028",
+    "file": "englishpod_0028pb.mp3",
+    "audio_url": "https://orangecdf.github.io/englishpod-365/audio/englishpod_0028pb.mp3",
+    "size": 4195646,
+    "pubdate": "2010-01-29T00:00:00+08:00"
   }
 ]
