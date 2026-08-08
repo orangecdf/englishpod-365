@@ -5,7 +5,7 @@
     <link>https://github.com/orangecdf/englishpod-365</link>
     <description>EnglishPod 365 期英语学习播客（Dialogue Practice）</description>
     <language>en</language>
-    <lastBuildDate>Sat, 08 Aug 2026 08:37:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 08 Aug 2026 08:43:37 +0000</lastBuildDate>
     <atom:link href="https://orangecdf.github.io/englishpod-365/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>EnglishPod</itunes:author>
     <itunes:category text="Education"/>
@@ -1602,7 +1602,127 @@
       <link>https://archive.org/details/englishpod_all</link>
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0159pb.mp3</guid>
       <pubDate>Wed, 09 Jun 2010 00:00:00 +0800</pubDate>
-      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0159pb.mp3" type="audio/mpeg" length="3145728"/>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0159pb.mp3" type="audio/mpeg" length="4516918"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0160</title>
+      <description>EnglishPod 0160 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0160pb.mp3</guid>
+      <pubDate>Thu, 10 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0160pb.mp3" type="audio/mpeg" length="4089824"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0161</title>
+      <description>EnglishPod 0161 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0161pb.mp3</guid>
+      <pubDate>Fri, 11 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0161pb.mp3" type="audio/mpeg" length="4198902"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0162</title>
+      <description>EnglishPod 0162 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0162pb.mp3</guid>
+      <pubDate>Sat, 12 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0162pb.mp3" type="audio/mpeg" length="3659889"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0163</title>
+      <description>EnglishPod 0163 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0163pb.mp3</guid>
+      <pubDate>Sun, 13 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0163pb.mp3" type="audio/mpeg" length="4504856"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0164</title>
+      <description>EnglishPod 0164 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0164pb.mp3</guid>
+      <pubDate>Mon, 14 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0164pb.mp3" type="audio/mpeg" length="5510146"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0165</title>
+      <description>EnglishPod 0165 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0165pb.mp3</guid>
+      <pubDate>Tue, 15 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0165pb.mp3" type="audio/mpeg" length="4714882"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0166</title>
+      <description>EnglishPod 0166 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0166pb.mp3</guid>
+      <pubDate>Wed, 16 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0166pb.mp3" type="audio/mpeg" length="5190244"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0167</title>
+      <description>EnglishPod 0167 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0167pb.mp3</guid>
+      <pubDate>Thu, 17 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0167pb.mp3" type="audio/mpeg" length="4488239"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0168</title>
+      <description>EnglishPod 0168 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0168pb.mp3</guid>
+      <pubDate>Fri, 18 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0168pb.mp3" type="audio/mpeg" length="6335998"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0169</title>
+      <description>EnglishPod 0169 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0169pb.mp3</guid>
+      <pubDate>Sat, 19 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0169pb.mp3" type="audio/mpeg" length="5297611"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0170</title>
+      <description>EnglishPod 0170 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0170pb.mp3</guid>
+      <pubDate>Sun, 20 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0170pb.mp3" type="audio/mpeg" length="4837759"/>
+      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0171</title>
+      <description>EnglishPod 0171 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0171pb.mp3</guid>
+      <pubDate>Mon, 21 Jun 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0171pb.mp3" type="audio/mpeg" length="2359296"/>
       <itunes:duration>00:10:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
