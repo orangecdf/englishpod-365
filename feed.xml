@@ -5,7 +5,7 @@
     <link>https://github.com/orangecdf/englishpod-365</link>
     <description>EnglishPod 365 期英语学习播客（Dialogue Practice）</description>
     <language>en</language>
-    <lastBuildDate>Sat, 08 Aug 2026 09:27:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 08 Aug 2026 09:48:45 +0000</lastBuildDate>
     <atom:link href="https://orangecdf.github.io/englishpod-365/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>EnglishPod</itunes:author>
     <itunes:category text="Education"/>
@@ -23,7 +23,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3</guid>
       <pubDate>Sat, 02 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0001pb.mp3" type="audio/mpeg" length="2828157"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:07:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -33,7 +33,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3</guid>
       <pubDate>Sun, 03 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0002pb.mp3" type="audio/mpeg" length="2745868"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:07:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -43,7 +43,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3</guid>
       <pubDate>Mon, 04 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0003pb.mp3" type="audio/mpeg" length="3398823"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:08:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0004pb.mp3</guid>
       <pubDate>Tue, 05 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0004pb.mp3" type="audio/mpeg" length="3579231"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -63,7 +63,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0005pb.mp3</guid>
       <pubDate>Wed, 06 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0005pb.mp3" type="audio/mpeg" length="4266034"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -73,7 +73,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0006pb.mp3</guid>
       <pubDate>Thu, 07 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0006pb.mp3" type="audio/mpeg" length="4043782"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -83,7 +83,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0007pb.mp3</guid>
       <pubDate>Fri, 08 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0007pb.mp3" type="audio/mpeg" length="4220576"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0008pb.mp3</guid>
       <pubDate>Sat, 09 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0008pb.mp3" type="audio/mpeg" length="4361967"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:40</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -103,7 +103,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0009pb.mp3</guid>
       <pubDate>Sun, 10 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0009pb.mp3" type="audio/mpeg" length="4365721"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:40</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -113,7 +113,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0010pb.mp3</guid>
       <pubDate>Mon, 11 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0010pb.mp3" type="audio/mpeg" length="6084445"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -123,7 +123,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0011pb.mp3</guid>
       <pubDate>Tue, 12 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0011pb.mp3" type="audio/mpeg" length="5974345"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -133,7 +133,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0012pb.mp3</guid>
       <pubDate>Wed, 13 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0012pb.mp3" type="audio/mpeg" length="5665654"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -143,7 +143,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0013pb.mp3</guid>
       <pubDate>Thu, 14 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0013pb.mp3" type="audio/mpeg" length="5373663"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -153,7 +153,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0014pb.mp3</guid>
       <pubDate>Fri, 15 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0014pb.mp3" type="audio/mpeg" length="5889492"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -163,7 +163,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0015pb.mp3</guid>
       <pubDate>Sat, 16 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0015pb.mp3" type="audio/mpeg" length="5298115"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -173,7 +173,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0016pb.mp3</guid>
       <pubDate>Sun, 17 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0016pb.mp3" type="audio/mpeg" length="4744235"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -183,7 +183,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0017pb.mp3</guid>
       <pubDate>Mon, 18 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0017pb.mp3" type="audio/mpeg" length="4580139"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -193,7 +193,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0018pb.mp3</guid>
       <pubDate>Tue, 19 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0018pb.mp3" type="audio/mpeg" length="4679662"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -203,7 +203,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0019pb.mp3</guid>
       <pubDate>Wed, 20 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0019pb.mp3" type="audio/mpeg" length="5018188"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -213,7 +213,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0020pb.mp3</guid>
       <pubDate>Thu, 21 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0020pb.mp3" type="audio/mpeg" length="3844114"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -223,7 +223,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0021pb.mp3</guid>
       <pubDate>Fri, 22 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0021pb.mp3" type="audio/mpeg" length="4786370"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:48</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -233,7 +233,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0022pb.mp3</guid>
       <pubDate>Sat, 23 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0022pb.mp3" type="audio/mpeg" length="5204234"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -243,7 +243,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0023pb.mp3</guid>
       <pubDate>Sun, 24 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0023pb.mp3" type="audio/mpeg" length="3771860"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -253,7 +253,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0024pb.mp3</guid>
       <pubDate>Mon, 25 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0024pb.mp3" type="audio/mpeg" length="4637506"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -263,7 +263,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0025pb.mp3</guid>
       <pubDate>Tue, 26 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0025pb.mp3" type="audio/mpeg" length="4225459"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -273,7 +273,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0026pb.mp3</guid>
       <pubDate>Wed, 27 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0026pb.mp3" type="audio/mpeg" length="3704932"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -283,7 +283,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0027pb.mp3</guid>
       <pubDate>Thu, 28 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0027pb.mp3" type="audio/mpeg" length="3610107"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -293,7 +293,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0028pb.mp3</guid>
       <pubDate>Fri, 29 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0028pb.mp3" type="audio/mpeg" length="4195646"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -303,7 +303,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0029pb.mp3</guid>
       <pubDate>Sat, 30 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0029pb.mp3" type="audio/mpeg" length="4242696"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -313,7 +313,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0030pb.mp3</guid>
       <pubDate>Sun, 31 Jan 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0030pb.mp3" type="audio/mpeg" length="4318677"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -323,7 +323,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0031pb.mp3</guid>
       <pubDate>Mon, 01 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0031pb.mp3" type="audio/mpeg" length="3570058"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -333,7 +333,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0032pb.mp3</guid>
       <pubDate>Tue, 02 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0032pb.mp3" type="audio/mpeg" length="4956434"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -343,7 +343,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0033pb.mp3</guid>
       <pubDate>Wed, 03 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0033pb.mp3" type="audio/mpeg" length="3392982"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:08:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -353,7 +353,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0034pb.mp3</guid>
       <pubDate>Thu, 04 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0034pb.mp3" type="audio/mpeg" length="4936092"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -363,7 +363,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0035pb.mp3</guid>
       <pubDate>Fri, 05 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0035pb.mp3" type="audio/mpeg" length="4005522"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -373,7 +373,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0036pb.mp3</guid>
       <pubDate>Sat, 06 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0036pb.mp3" type="audio/mpeg" length="3960885"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -383,7 +383,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0037pb.mp3</guid>
       <pubDate>Sun, 07 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0037pb.mp3" type="audio/mpeg" length="5113478"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -393,7 +393,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0038pb.mp3</guid>
       <pubDate>Mon, 08 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0038pb.mp3" type="audio/mpeg" length="4842321"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -403,7 +403,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0039pb.mp3</guid>
       <pubDate>Tue, 09 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0039pb.mp3" type="audio/mpeg" length="4260553"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -413,7 +413,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0040pb.mp3</guid>
       <pubDate>Wed, 10 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0040pb.mp3" type="audio/mpeg" length="4111504"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -423,7 +423,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0041pb.mp3</guid>
       <pubDate>Thu, 11 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0041pb.mp3" type="audio/mpeg" length="5130872"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -433,7 +433,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0042pb.mp3</guid>
       <pubDate>Fri, 12 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0042pb.mp3" type="audio/mpeg" length="4454904"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -443,7 +443,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0043pb.mp3</guid>
       <pubDate>Sat, 13 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0043pb.mp3" type="audio/mpeg" length="5852723"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -453,7 +453,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0044pb.mp3</guid>
       <pubDate>Sun, 14 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0044pb.mp3" type="audio/mpeg" length="3865732"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -463,7 +463,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0045pb.mp3</guid>
       <pubDate>Mon, 15 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0045pb.mp3" type="audio/mpeg" length="5437169"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -473,7 +473,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0046pb.mp3</guid>
       <pubDate>Tue, 16 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0046pb.mp3" type="audio/mpeg" length="5604080"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -483,7 +483,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0047pb.mp3</guid>
       <pubDate>Wed, 17 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0047pb.mp3" type="audio/mpeg" length="4796083"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -493,7 +493,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0048pb.mp3</guid>
       <pubDate>Thu, 18 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0048pb.mp3" type="audio/mpeg" length="5045458"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -503,7 +503,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0049pb.mp3</guid>
       <pubDate>Fri, 19 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0049pb.mp3" type="audio/mpeg" length="4466632"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -513,7 +513,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0050pb.mp3</guid>
       <pubDate>Sat, 20 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0050pb.mp3" type="audio/mpeg" length="5466606"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -523,7 +523,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0051pb.mp3</guid>
       <pubDate>Sun, 21 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0051pb.mp3" type="audio/mpeg" length="3710524"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -533,7 +533,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0052pb.mp3</guid>
       <pubDate>Mon, 22 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0052pb.mp3" type="audio/mpeg" length="5012535"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -543,7 +543,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0053pb.mp3</guid>
       <pubDate>Tue, 23 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0053pb.mp3" type="audio/mpeg" length="4510359"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -553,7 +553,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0054pb.mp3</guid>
       <pubDate>Wed, 24 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0054pb.mp3" type="audio/mpeg" length="5133786"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -563,7 +563,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0055pb.mp3</guid>
       <pubDate>Thu, 25 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0055pb.mp3" type="audio/mpeg" length="5659771"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -573,7 +573,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0056pb.mp3</guid>
       <pubDate>Fri, 26 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0056pb.mp3" type="audio/mpeg" length="4628629"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -583,7 +583,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0057pb.mp3</guid>
       <pubDate>Sat, 27 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0057pb.mp3" type="audio/mpeg" length="5249913"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -593,7 +593,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0058pb.mp3</guid>
       <pubDate>Sun, 28 Feb 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0058pb.mp3" type="audio/mpeg" length="4628478"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -603,7 +603,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0059pb.mp3</guid>
       <pubDate>Mon, 01 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0059pb.mp3" type="audio/mpeg" length="6714131"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:18:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -613,7 +613,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0060pb.mp3</guid>
       <pubDate>Tue, 02 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0060pb.mp3" type="audio/mpeg" length="4214217"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -623,7 +623,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0061pb.mp3</guid>
       <pubDate>Wed, 03 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0061pb.mp3" type="audio/mpeg" length="4660122"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -633,7 +633,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0062pb.mp3</guid>
       <pubDate>Thu, 04 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0062pb.mp3" type="audio/mpeg" length="6272455"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -643,7 +643,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0063pb.mp3</guid>
       <pubDate>Fri, 05 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0063pb.mp3" type="audio/mpeg" length="3450286"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -653,7 +653,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0064pb.mp3</guid>
       <pubDate>Sat, 06 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0064pb.mp3" type="audio/mpeg" length="6229674"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -663,7 +663,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0065pb.mp3</guid>
       <pubDate>Sun, 07 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0065pb.mp3" type="audio/mpeg" length="5265749"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -673,7 +673,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0066pb.mp3</guid>
       <pubDate>Mon, 08 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0066pb.mp3" type="audio/mpeg" length="2331363"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:05:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -683,7 +683,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0067pb.mp3</guid>
       <pubDate>Tue, 09 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0067pb.mp3" type="audio/mpeg" length="5595352"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -693,7 +693,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0068pb.mp3</guid>
       <pubDate>Wed, 10 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0068pb.mp3" type="audio/mpeg" length="3477726"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -703,7 +703,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0069pb.mp3</guid>
       <pubDate>Thu, 11 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0069pb.mp3" type="audio/mpeg" length="5004955"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -713,7 +713,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0070pb.mp3</guid>
       <pubDate>Fri, 12 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0070pb.mp3" type="audio/mpeg" length="4742729"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -723,7 +723,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0071pb.mp3</guid>
       <pubDate>Sat, 13 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0071pb.mp3" type="audio/mpeg" length="4334582"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -733,7 +733,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0072pb.mp3</guid>
       <pubDate>Sun, 14 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0072pb.mp3" type="audio/mpeg" length="3837425"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -743,7 +743,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0073pb.mp3</guid>
       <pubDate>Mon, 15 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0073pb.mp3" type="audio/mpeg" length="4688962"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -753,7 +753,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0074pb.mp3</guid>
       <pubDate>Tue, 16 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0074pb.mp3" type="audio/mpeg" length="5326721"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -763,7 +763,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0075pb.mp3</guid>
       <pubDate>Wed, 17 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0075pb.mp3" type="audio/mpeg" length="5430637"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -773,7 +773,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0076pb.mp3</guid>
       <pubDate>Thu, 18 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0076pb.mp3" type="audio/mpeg" length="4658249"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -783,7 +783,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0077pb.mp3</guid>
       <pubDate>Fri, 19 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0077pb.mp3" type="audio/mpeg" length="4684167"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:37</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -793,7 +793,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0078pb.mp3</guid>
       <pubDate>Sat, 20 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0078pb.mp3" type="audio/mpeg" length="5642294"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -803,7 +803,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0079pb.mp3</guid>
       <pubDate>Sun, 21 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0079pb.mp3" type="audio/mpeg" length="5279765"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -813,7 +813,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0080pb.mp3</guid>
       <pubDate>Mon, 22 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0080pb.mp3" type="audio/mpeg" length="4958478"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -823,7 +823,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0081pb.mp3</guid>
       <pubDate>Tue, 23 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0081pb.mp3" type="audio/mpeg" length="4940118"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -833,7 +833,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0082pb.mp3</guid>
       <pubDate>Wed, 24 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0082pb.mp3" type="audio/mpeg" length="5636650"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -843,7 +843,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0083pb.mp3</guid>
       <pubDate>Thu, 25 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0083pb.mp3" type="audio/mpeg" length="4595458"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -853,7 +853,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0084pb.mp3</guid>
       <pubDate>Fri, 26 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0084pb.mp3" type="audio/mpeg" length="4248132"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -863,7 +863,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0085pb.mp3</guid>
       <pubDate>Sat, 27 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0085pb.mp3" type="audio/mpeg" length="4918793"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -873,7 +873,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0086pb.mp3</guid>
       <pubDate>Sun, 28 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0086pb.mp3" type="audio/mpeg" length="4716311"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -883,7 +883,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0087pb.mp3</guid>
       <pubDate>Mon, 29 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0087pb.mp3" type="audio/mpeg" length="4196581"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -893,7 +893,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0088pb.mp3</guid>
       <pubDate>Tue, 30 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0088pb.mp3" type="audio/mpeg" length="4780257"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -903,7 +903,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0089pb.mp3</guid>
       <pubDate>Wed, 31 Mar 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0089pb.mp3" type="audio/mpeg" length="5015821"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -913,7 +913,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0090pb.mp3</guid>
       <pubDate>Thu, 01 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0090pb.mp3" type="audio/mpeg" length="5372572"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -923,7 +923,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0091pb.mp3</guid>
       <pubDate>Fri, 02 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0091pb.mp3" type="audio/mpeg" length="5339641"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -933,7 +933,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0092pb.mp3</guid>
       <pubDate>Sat, 03 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0092pb.mp3" type="audio/mpeg" length="4299533"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -943,7 +943,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0093pb.mp3</guid>
       <pubDate>Sun, 04 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0093pb.mp3" type="audio/mpeg" length="4024171"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -953,7 +953,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0094pb.mp3</guid>
       <pubDate>Mon, 05 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0094pb.mp3" type="audio/mpeg" length="4908452"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -963,7 +963,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0095pb.mp3</guid>
       <pubDate>Tue, 06 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0095pb.mp3" type="audio/mpeg" length="4965365"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -973,7 +973,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0096pb.mp3</guid>
       <pubDate>Wed, 07 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0096pb.mp3" type="audio/mpeg" length="4496403"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -983,7 +983,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0097pb.mp3</guid>
       <pubDate>Thu, 08 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0097pb.mp3" type="audio/mpeg" length="4774307"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -993,7 +993,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0098pb.mp3</guid>
       <pubDate>Fri, 09 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0098pb.mp3" type="audio/mpeg" length="5468780"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:48</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1003,7 +1003,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0099pb.mp3</guid>
       <pubDate>Sat, 10 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0099pb.mp3" type="audio/mpeg" length="5034777"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1013,7 +1013,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0100pb.mp3</guid>
       <pubDate>Sun, 11 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0100pb.mp3" type="audio/mpeg" length="5145289"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1023,7 +1023,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0101pb.mp3</guid>
       <pubDate>Mon, 12 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0101pb.mp3" type="audio/mpeg" length="4423353"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1033,7 +1033,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0102pb.mp3</guid>
       <pubDate>Tue, 13 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0102pb.mp3" type="audio/mpeg" length="5944154"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1043,7 +1043,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0103pb.mp3</guid>
       <pubDate>Wed, 14 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0103pb.mp3" type="audio/mpeg" length="4872406"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1053,7 +1053,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0104pb.mp3</guid>
       <pubDate>Thu, 15 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0104pb.mp3" type="audio/mpeg" length="5123483"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1063,7 +1063,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0105pb.mp3</guid>
       <pubDate>Fri, 16 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0105pb.mp3" type="audio/mpeg" length="4961590"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1073,7 +1073,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0106pb.mp3</guid>
       <pubDate>Sat, 17 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0106pb.mp3" type="audio/mpeg" length="5436970"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1083,7 +1083,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0107pb.mp3</guid>
       <pubDate>Sun, 18 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0107pb.mp3" type="audio/mpeg" length="5115216"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1093,7 +1093,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0108pb.mp3</guid>
       <pubDate>Mon, 19 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0108pb.mp3" type="audio/mpeg" length="4877751"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1103,7 +1103,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0109pb.mp3</guid>
       <pubDate>Tue, 20 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0109pb.mp3" type="audio/mpeg" length="5339633"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1113,7 +1113,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0110pb.mp3</guid>
       <pubDate>Wed, 21 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0110pb.mp3" type="audio/mpeg" length="4694837"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1123,7 +1123,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0111pb.mp3</guid>
       <pubDate>Thu, 22 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0111pb.mp3" type="audio/mpeg" length="5492595"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1133,7 +1133,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0112pb.mp3</guid>
       <pubDate>Fri, 23 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0112pb.mp3" type="audio/mpeg" length="4646238"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1143,7 +1143,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0113pb.mp3</guid>
       <pubDate>Sat, 24 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0113pb.mp3" type="audio/mpeg" length="4942936"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:20</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1153,7 +1153,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0114pb.mp3</guid>
       <pubDate>Sun, 25 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0114pb.mp3" type="audio/mpeg" length="4621783"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1163,7 +1163,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0115pb.mp3</guid>
       <pubDate>Mon, 26 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0115pb.mp3" type="audio/mpeg" length="4533237"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1173,7 +1173,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0116pb.mp3</guid>
       <pubDate>Tue, 27 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0116pb.mp3" type="audio/mpeg" length="5588532"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1183,7 +1183,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0117pb.mp3</guid>
       <pubDate>Wed, 28 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0117pb.mp3" type="audio/mpeg" length="4825411"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1193,7 +1193,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0118pb.mp3</guid>
       <pubDate>Thu, 29 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0118pb.mp3" type="audio/mpeg" length="4564891"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1203,7 +1203,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0119pb.mp3</guid>
       <pubDate>Fri, 30 Apr 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0119pb.mp3" type="audio/mpeg" length="4005818"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1213,7 +1213,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0120pb.mp3</guid>
       <pubDate>Sat, 01 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0120pb.mp3" type="audio/mpeg" length="5769407"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1223,7 +1223,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0121pb.mp3</guid>
       <pubDate>Sun, 02 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0121pb.mp3" type="audio/mpeg" length="6454330"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1233,7 +1233,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0122pb.mp3</guid>
       <pubDate>Mon, 03 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0122pb.mp3" type="audio/mpeg" length="5025540"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:34</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1243,7 +1243,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0123pb.mp3</guid>
       <pubDate>Tue, 04 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0123pb.mp3" type="audio/mpeg" length="6072206"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1253,7 +1253,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0124pb.mp3</guid>
       <pubDate>Wed, 05 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0124pb.mp3" type="audio/mpeg" length="4879779"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1263,7 +1263,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0125pb.mp3</guid>
       <pubDate>Thu, 06 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0125pb.mp3" type="audio/mpeg" length="5695574"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1273,7 +1273,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0126pb.mp3</guid>
       <pubDate>Fri, 07 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0126pb.mp3" type="audio/mpeg" length="4792474"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1283,7 +1283,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0127pb.mp3</guid>
       <pubDate>Sat, 08 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0127pb.mp3" type="audio/mpeg" length="7480004"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:20:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1293,7 +1293,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0128pb.mp3</guid>
       <pubDate>Sun, 09 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0128pb.mp3" type="audio/mpeg" length="6737102"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:18:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1303,7 +1303,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0129pb.mp3</guid>
       <pubDate>Mon, 10 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0129pb.mp3" type="audio/mpeg" length="6492263"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1313,7 +1313,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0130pb.mp3</guid>
       <pubDate>Tue, 11 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0130pb.mp3" type="audio/mpeg" length="5402640"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:37</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1323,7 +1323,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0131pb.mp3</guid>
       <pubDate>Wed, 12 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0131pb.mp3" type="audio/mpeg" length="4893565"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1333,7 +1333,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0132pb.mp3</guid>
       <pubDate>Thu, 13 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0132pb.mp3" type="audio/mpeg" length="5320519"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1343,7 +1343,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0133pb.mp3</guid>
       <pubDate>Fri, 14 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0133pb.mp3" type="audio/mpeg" length="5995726"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1353,7 +1353,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0134pb.mp3</guid>
       <pubDate>Sat, 15 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0134pb.mp3" type="audio/mpeg" length="6260288"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1363,7 +1363,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0135pb.mp3</guid>
       <pubDate>Sun, 16 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0135pb.mp3" type="audio/mpeg" length="6295237"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1373,7 +1373,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0136pb.mp3</guid>
       <pubDate>Mon, 17 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0136pb.mp3" type="audio/mpeg" length="5049349"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1383,7 +1383,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0137pb.mp3</guid>
       <pubDate>Tue, 18 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0137pb.mp3" type="audio/mpeg" length="5454387"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1393,7 +1393,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0138pb.mp3</guid>
       <pubDate>Wed, 19 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0138pb.mp3" type="audio/mpeg" length="5635859"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1403,7 +1403,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0139pb.mp3</guid>
       <pubDate>Thu, 20 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0139pb.mp3" type="audio/mpeg" length="5172238"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1413,7 +1413,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0140pb.mp3</guid>
       <pubDate>Fri, 21 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0140pb.mp3" type="audio/mpeg" length="5332268"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1423,7 +1423,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0141pb.mp3</guid>
       <pubDate>Sat, 22 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0141pb.mp3" type="audio/mpeg" length="4971466"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1433,7 +1433,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0142pb.mp3</guid>
       <pubDate>Sun, 23 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0142pb.mp3" type="audio/mpeg" length="5646834"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1443,7 +1443,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0143pb.mp3</guid>
       <pubDate>Mon, 24 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0143pb.mp3" type="audio/mpeg" length="5879583"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1453,7 +1453,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0144pb.mp3</guid>
       <pubDate>Tue, 25 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0144pb.mp3" type="audio/mpeg" length="5372546"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1463,7 +1463,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0145pb.mp3</guid>
       <pubDate>Wed, 26 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0145pb.mp3" type="audio/mpeg" length="5084151"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1473,7 +1473,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0146pb.mp3</guid>
       <pubDate>Thu, 27 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0146pb.mp3" type="audio/mpeg" length="4246423"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1483,7 +1483,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0147pb.mp3</guid>
       <pubDate>Fri, 28 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0147pb.mp3" type="audio/mpeg" length="4260644"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1493,7 +1493,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0148pb.mp3</guid>
       <pubDate>Sat, 29 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0148pb.mp3" type="audio/mpeg" length="4805300"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1503,7 +1503,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0149pb.mp3</guid>
       <pubDate>Sun, 30 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0149pb.mp3" type="audio/mpeg" length="4336339"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1513,7 +1513,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0150pb.mp3</guid>
       <pubDate>Mon, 31 May 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0150pb.mp3" type="audio/mpeg" length="3565052"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1523,7 +1523,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0151pb.mp3</guid>
       <pubDate>Tue, 01 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0151pb.mp3" type="audio/mpeg" length="4889474"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1533,7 +1533,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0152pb.mp3</guid>
       <pubDate>Wed, 02 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0152pb.mp3" type="audio/mpeg" length="4422393"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1543,7 +1543,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0153pb.mp3</guid>
       <pubDate>Thu, 03 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0153pb.mp3" type="audio/mpeg" length="4891660"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1553,7 +1553,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0154pb.mp3</guid>
       <pubDate>Fri, 04 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0154pb.mp3" type="audio/mpeg" length="5075034"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1563,7 +1563,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0155pb.mp3</guid>
       <pubDate>Sat, 05 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0155pb.mp3" type="audio/mpeg" length="5549320"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1573,7 +1573,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0156pb.mp3</guid>
       <pubDate>Sun, 06 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0156pb.mp3" type="audio/mpeg" length="6244598"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1583,7 +1583,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0157pb.mp3</guid>
       <pubDate>Mon, 07 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0157pb.mp3" type="audio/mpeg" length="3932913"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1593,7 +1593,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0158pb.mp3</guid>
       <pubDate>Tue, 08 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0158pb.mp3" type="audio/mpeg" length="5125203"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1603,7 +1603,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0159pb.mp3</guid>
       <pubDate>Wed, 09 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0159pb.mp3" type="audio/mpeg" length="4516918"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1613,7 +1613,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0160pb.mp3</guid>
       <pubDate>Thu, 10 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0160pb.mp3" type="audio/mpeg" length="4089824"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1623,7 +1623,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0161pb.mp3</guid>
       <pubDate>Fri, 11 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0161pb.mp3" type="audio/mpeg" length="4198902"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1633,7 +1633,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0162pb.mp3</guid>
       <pubDate>Sat, 12 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0162pb.mp3" type="audio/mpeg" length="3659889"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1643,7 +1643,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0163pb.mp3</guid>
       <pubDate>Sun, 13 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0163pb.mp3" type="audio/mpeg" length="4504856"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1653,7 +1653,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0164pb.mp3</guid>
       <pubDate>Mon, 14 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0164pb.mp3" type="audio/mpeg" length="5510146"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1663,7 +1663,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0165pb.mp3</guid>
       <pubDate>Tue, 15 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0165pb.mp3" type="audio/mpeg" length="4714882"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1673,7 +1673,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0166pb.mp3</guid>
       <pubDate>Wed, 16 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0166pb.mp3" type="audio/mpeg" length="5190244"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1683,7 +1683,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0167pb.mp3</guid>
       <pubDate>Thu, 17 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0167pb.mp3" type="audio/mpeg" length="4488239"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1693,7 +1693,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0168pb.mp3</guid>
       <pubDate>Fri, 18 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0168pb.mp3" type="audio/mpeg" length="6335998"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1703,7 +1703,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0169pb.mp3</guid>
       <pubDate>Sat, 19 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0169pb.mp3" type="audio/mpeg" length="5297611"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1713,7 +1713,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0170pb.mp3</guid>
       <pubDate>Sun, 20 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0170pb.mp3" type="audio/mpeg" length="4837759"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1723,7 +1723,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0171pb.mp3</guid>
       <pubDate>Mon, 21 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0171pb.mp3" type="audio/mpeg" length="5428327"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1733,7 +1733,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0172pb.mp3</guid>
       <pubDate>Tue, 22 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0172pb.mp3" type="audio/mpeg" length="3679793"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1743,7 +1743,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0173pb.mp3</guid>
       <pubDate>Wed, 23 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0173pb.mp3" type="audio/mpeg" length="4794028"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1753,7 +1753,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0174pb.mp3</guid>
       <pubDate>Thu, 24 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0174pb.mp3" type="audio/mpeg" length="4024773"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1763,7 +1763,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0175pb.mp3</guid>
       <pubDate>Fri, 25 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0175pb.mp3" type="audio/mpeg" length="4464110"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1773,7 +1773,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0176pb.mp3</guid>
       <pubDate>Sat, 26 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0176pb.mp3" type="audio/mpeg" length="3594054"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:09:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1783,7 +1783,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0177pb.mp3</guid>
       <pubDate>Sun, 27 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0177pb.mp3" type="audio/mpeg" length="3815384"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1793,7 +1793,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0178pb.mp3</guid>
       <pubDate>Mon, 28 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0178pb.mp3" type="audio/mpeg" length="5347316"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1803,7 +1803,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0179pb.mp3</guid>
       <pubDate>Tue, 29 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0179pb.mp3" type="audio/mpeg" length="4566915"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1813,7 +1813,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0180pb.mp3</guid>
       <pubDate>Wed, 30 Jun 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0180pb.mp3" type="audio/mpeg" length="2816028"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:07:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1823,7 +1823,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0181pb.mp3</guid>
       <pubDate>Thu, 01 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0181pb.mp3" type="audio/mpeg" length="4430241"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1833,7 +1833,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0182pb.mp3</guid>
       <pubDate>Fri, 02 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0182pb.mp3" type="audio/mpeg" length="4416447"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1843,7 +1843,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0183pb.mp3</guid>
       <pubDate>Sat, 03 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0183pb.mp3" type="audio/mpeg" length="3754714"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1853,7 +1853,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0184pb.mp3</guid>
       <pubDate>Sun, 04 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0184pb.mp3" type="audio/mpeg" length="4214257"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1863,7 +1863,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0185pb.mp3</guid>
       <pubDate>Mon, 05 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0185pb.mp3" type="audio/mpeg" length="4623798"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1873,7 +1873,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0186pb.mp3</guid>
       <pubDate>Tue, 06 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0186pb.mp3" type="audio/mpeg" length="5048870"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1883,7 +1883,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0187pb.mp3</guid>
       <pubDate>Wed, 07 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0187pb.mp3" type="audio/mpeg" length="4606404"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1893,7 +1893,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0188pb.mp3</guid>
       <pubDate>Thu, 08 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0188pb.mp3" type="audio/mpeg" length="4660949"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1903,7 +1903,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0189pb.mp3</guid>
       <pubDate>Fri, 09 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0189pb.mp3" type="audio/mpeg" length="4318179"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1913,7 +1913,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0190pb.mp3</guid>
       <pubDate>Sat, 10 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0190pb.mp3" type="audio/mpeg" length="4143409"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1923,7 +1923,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0191pb.mp3</guid>
       <pubDate>Sun, 11 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0191pb.mp3" type="audio/mpeg" length="4842138"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1933,7 +1933,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0192pb.mp3</guid>
       <pubDate>Mon, 12 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0192pb.mp3" type="audio/mpeg" length="6240842"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1943,7 +1943,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0193pb.mp3</guid>
       <pubDate>Tue, 13 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0193pb.mp3" type="audio/mpeg" length="6157309"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1953,7 +1953,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0194pb.mp3</guid>
       <pubDate>Wed, 14 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0194pb.mp3" type="audio/mpeg" length="4208606"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1963,7 +1963,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0195pb.mp3</guid>
       <pubDate>Thu, 15 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0195pb.mp3" type="audio/mpeg" length="5011715"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1973,7 +1973,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0196pb.mp3</guid>
       <pubDate>Fri, 16 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0196pb.mp3" type="audio/mpeg" length="4841980"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:03</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1983,7 +1983,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0197pb.mp3</guid>
       <pubDate>Sat, 17 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0197pb.mp3" type="audio/mpeg" length="4126634"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -1993,7 +1993,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0198pb.mp3</guid>
       <pubDate>Sun, 18 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0198pb.mp3" type="audio/mpeg" length="5082567"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2003,7 +2003,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0199pb.mp3</guid>
       <pubDate>Mon, 19 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0199pb.mp3" type="audio/mpeg" length="4651867"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2013,7 +2013,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0200pb.mp3</guid>
       <pubDate>Tue, 20 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0200pb.mp3" type="audio/mpeg" length="4257662"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2023,7 +2023,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0201pb.mp3</guid>
       <pubDate>Wed, 21 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0201pb.mp3" type="audio/mpeg" length="4202972"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2033,7 +2033,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0202pb.mp3</guid>
       <pubDate>Thu, 22 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0202pb.mp3" type="audio/mpeg" length="4249681"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2043,7 +2043,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0203pb.mp3</guid>
       <pubDate>Fri, 23 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0203pb.mp3" type="audio/mpeg" length="4354222"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2053,7 +2053,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0204pb.mp3</guid>
       <pubDate>Sat, 24 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0204pb.mp3" type="audio/mpeg" length="5673774"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2063,7 +2063,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0205pb.mp3</guid>
       <pubDate>Sun, 25 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0205pb.mp3" type="audio/mpeg" length="6043512"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2073,7 +2073,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0206pb.mp3</guid>
       <pubDate>Mon, 26 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0206pb.mp3" type="audio/mpeg" length="4507040"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2083,7 +2083,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0207pb.mp3</guid>
       <pubDate>Tue, 27 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0207pb.mp3" type="audio/mpeg" length="4560167"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2093,7 +2093,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0208pb.mp3</guid>
       <pubDate>Wed, 28 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0208pb.mp3" type="audio/mpeg" length="4810495"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2103,7 +2103,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0209pb.mp3</guid>
       <pubDate>Thu, 29 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0209pb.mp3" type="audio/mpeg" length="4228199"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:21</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2113,7 +2113,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0210pb.mp3</guid>
       <pubDate>Fri, 30 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0210pb.mp3" type="audio/mpeg" length="4525063"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2123,7 +2123,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0211pb.mp3</guid>
       <pubDate>Sat, 31 Jul 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0211pb.mp3" type="audio/mpeg" length="4676781"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2133,7 +2133,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0212pb.mp3</guid>
       <pubDate>Sun, 01 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0212pb.mp3" type="audio/mpeg" length="5886158"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2143,7 +2143,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0213pb.mp3</guid>
       <pubDate>Mon, 02 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0213pb.mp3" type="audio/mpeg" length="5772513"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2153,7 +2153,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0214pb.mp3</guid>
       <pubDate>Tue, 03 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0214pb.mp3" type="audio/mpeg" length="5272379"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2163,7 +2163,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0215pb.mp3</guid>
       <pubDate>Wed, 04 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0215pb.mp3" type="audio/mpeg" length="5437252"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2173,7 +2173,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0216pb.mp3</guid>
       <pubDate>Thu, 05 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0216pb.mp3" type="audio/mpeg" length="4294966"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2183,7 +2183,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0217pb.mp3</guid>
       <pubDate>Fri, 06 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0217pb.mp3" type="audio/mpeg" length="5566246"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2193,7 +2193,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0218pb.mp3</guid>
       <pubDate>Sat, 07 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0218pb.mp3" type="audio/mpeg" length="7098014"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:19:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2203,7 +2203,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0219pb.mp3</guid>
       <pubDate>Sun, 08 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0219pb.mp3" type="audio/mpeg" length="4524427"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:11</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2213,7 +2213,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0220pb.mp3</guid>
       <pubDate>Mon, 09 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0220pb.mp3" type="audio/mpeg" length="5458880"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2223,7 +2223,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0221pb.mp3</guid>
       <pubDate>Tue, 10 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0221pb.mp3" type="audio/mpeg" length="5177541"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2233,7 +2233,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0222pb.mp3</guid>
       <pubDate>Wed, 11 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0222pb.mp3" type="audio/mpeg" length="7571979"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:20:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2243,7 +2243,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0223pb.mp3</guid>
       <pubDate>Thu, 12 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0223pb.mp3" type="audio/mpeg" length="5230046"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2253,7 +2253,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0224pb.mp3</guid>
       <pubDate>Fri, 13 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0224pb.mp3" type="audio/mpeg" length="6291619"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2263,7 +2263,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0225pb.mp3</guid>
       <pubDate>Sat, 14 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0225pb.mp3" type="audio/mpeg" length="6181899"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2273,7 +2273,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0226pb.mp3</guid>
       <pubDate>Sun, 15 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0226pb.mp3" type="audio/mpeg" length="6435494"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2283,7 +2283,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0227pb.mp3</guid>
       <pubDate>Mon, 16 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0227pb.mp3" type="audio/mpeg" length="5890068"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2293,7 +2293,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0228pb.mp3</guid>
       <pubDate>Tue, 17 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0228pb.mp3" type="audio/mpeg" length="5260303"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2303,7 +2303,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0229pb.mp3</guid>
       <pubDate>Wed, 18 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0229pb.mp3" type="audio/mpeg" length="5132095"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2313,7 +2313,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0230pb.mp3</guid>
       <pubDate>Thu, 19 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0230pb.mp3" type="audio/mpeg" length="5212177"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2323,7 +2323,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0231pb.mp3</guid>
       <pubDate>Fri, 20 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0231pb.mp3" type="audio/mpeg" length="7060718"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:19:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2333,7 +2333,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0232pb.mp3</guid>
       <pubDate>Sat, 21 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0232pb.mp3" type="audio/mpeg" length="6666512"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:18:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2343,7 +2343,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0233pb.mp3</guid>
       <pubDate>Sun, 22 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0233pb.mp3" type="audio/mpeg" length="5410756"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2353,7 +2353,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0234pb.mp3</guid>
       <pubDate>Mon, 23 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0234pb.mp3" type="audio/mpeg" length="6170470"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:45</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2363,7 +2363,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0235pb.mp3</guid>
       <pubDate>Tue, 24 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0235pb.mp3" type="audio/mpeg" length="5947765"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2373,7 +2373,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0236pb.mp3</guid>
       <pubDate>Wed, 25 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0236pb.mp3" type="audio/mpeg" length="5880812"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2383,7 +2383,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0237pb.mp3</guid>
       <pubDate>Thu, 26 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0237pb.mp3" type="audio/mpeg" length="6436438"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2393,7 +2393,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0238pb.mp3</guid>
       <pubDate>Fri, 27 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0238pb.mp3" type="audio/mpeg" length="5269584"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2403,7 +2403,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0239pb.mp3</guid>
       <pubDate>Sat, 28 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0239pb.mp3" type="audio/mpeg" length="5268297"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:15</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2413,7 +2413,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0240pb.mp3</guid>
       <pubDate>Sun, 29 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0240pb.mp3" type="audio/mpeg" length="5177071"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2423,7 +2423,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0241pb.mp3</guid>
       <pubDate>Mon, 30 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0241pb.mp3" type="audio/mpeg" length="5102650"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2433,7 +2433,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0242pb.mp3</guid>
       <pubDate>Tue, 31 Aug 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0242pb.mp3" type="audio/mpeg" length="5329588"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2443,7 +2443,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0243pb.mp3</guid>
       <pubDate>Wed, 01 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0243pb.mp3" type="audio/mpeg" length="6415917"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2453,7 +2453,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0244pb.mp3</guid>
       <pubDate>Thu, 02 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0244pb.mp3" type="audio/mpeg" length="5373340"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2463,7 +2463,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0245pb.mp3</guid>
       <pubDate>Fri, 03 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0245pb.mp3" type="audio/mpeg" length="5798221"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2473,7 +2473,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0246pb.mp3</guid>
       <pubDate>Sat, 04 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0246pb.mp3" type="audio/mpeg" length="4608760"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2483,7 +2483,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0247pb.mp3</guid>
       <pubDate>Sun, 05 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0247pb.mp3" type="audio/mpeg" length="5749679"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2493,7 +2493,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0248pb.mp3</guid>
       <pubDate>Mon, 06 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0248pb.mp3" type="audio/mpeg" length="4966417"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:24</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2503,7 +2503,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0249pb.mp3</guid>
       <pubDate>Tue, 07 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0249pb.mp3" type="audio/mpeg" length="6758851"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:18:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2513,7 +2513,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0250pb.mp3</guid>
       <pubDate>Wed, 08 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0250pb.mp3" type="audio/mpeg" length="3966799"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2523,7 +2523,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0251pb.mp3</guid>
       <pubDate>Thu, 09 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0251pb.mp3" type="audio/mpeg" length="5978146"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:16:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2533,7 +2533,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0252pb.mp3</guid>
       <pubDate>Fri, 10 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0252pb.mp3" type="audio/mpeg" length="5472369"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:49</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2543,7 +2543,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0253pb.mp3</guid>
       <pubDate>Sat, 11 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0253pb.mp3" type="audio/mpeg" length="4847963"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2553,7 +2553,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0254pb.mp3</guid>
       <pubDate>Sun, 12 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0254pb.mp3" type="audio/mpeg" length="4597470"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:23</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2563,7 +2563,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0255pb.mp3</guid>
       <pubDate>Mon, 13 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0255pb.mp3" type="audio/mpeg" length="6495058"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2573,7 +2573,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0256pb.mp3</guid>
       <pubDate>Tue, 14 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0256pb.mp3" type="audio/mpeg" length="4931819"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2583,7 +2583,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0257pb.mp3</guid>
       <pubDate>Wed, 15 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0257pb.mp3" type="audio/mpeg" length="6442080"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:30</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2593,7 +2593,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0258pb.mp3</guid>
       <pubDate>Thu, 16 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0258pb.mp3" type="audio/mpeg" length="4847931"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2603,7 +2603,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0259pb.mp3</guid>
       <pubDate>Fri, 17 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0259pb.mp3" type="audio/mpeg" length="4768513"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2613,7 +2613,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0260pb.mp3</guid>
       <pubDate>Sat, 18 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0260pb.mp3" type="audio/mpeg" length="5252768"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2623,7 +2623,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0261pb.mp3</guid>
       <pubDate>Sun, 19 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0261pb.mp3" type="audio/mpeg" length="4563624"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2633,7 +2633,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0262pb.mp3</guid>
       <pubDate>Mon, 20 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0262pb.mp3" type="audio/mpeg" length="4456438"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2643,7 +2643,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0263pb.mp3</guid>
       <pubDate>Tue, 21 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0263pb.mp3" type="audio/mpeg" length="5580821"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2653,7 +2653,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0264pb.mp3</guid>
       <pubDate>Wed, 22 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0264pb.mp3" type="audio/mpeg" length="4783822"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2663,7 +2663,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0265pb.mp3</guid>
       <pubDate>Thu, 23 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0265pb.mp3" type="audio/mpeg" length="4542925"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2673,7 +2673,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0266pb.mp3</guid>
       <pubDate>Fri, 24 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0266pb.mp3" type="audio/mpeg" length="5819222"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2683,7 +2683,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0267pb.mp3</guid>
       <pubDate>Sat, 25 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0267pb.mp3" type="audio/mpeg" length="4760638"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2693,7 +2693,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0268pb.mp3</guid>
       <pubDate>Sun, 26 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0268pb.mp3" type="audio/mpeg" length="4926936"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:18</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2703,7 +2703,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0269pb.mp3</guid>
       <pubDate>Mon, 27 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0269pb.mp3" type="audio/mpeg" length="6495689"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:39</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2713,7 +2713,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0270pb.mp3</guid>
       <pubDate>Tue, 28 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0270pb.mp3" type="audio/mpeg" length="4505465"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:07</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2723,7 +2723,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0271pb.mp3</guid>
       <pubDate>Wed, 29 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0271pb.mp3" type="audio/mpeg" length="5103287"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2733,7 +2733,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0272pb.mp3</guid>
       <pubDate>Thu, 30 Sep 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0272pb.mp3" type="audio/mpeg" length="5101529"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:47</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2743,7 +2743,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0273pb.mp3</guid>
       <pubDate>Fri, 01 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0273pb.mp3" type="audio/mpeg" length="6331751"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2753,7 +2753,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0274pb.mp3</guid>
       <pubDate>Sat, 02 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0274pb.mp3" type="audio/mpeg" length="5205650"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2763,7 +2763,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0275pb.mp3</guid>
       <pubDate>Sun, 03 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0275pb.mp3" type="audio/mpeg" length="4454059"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2773,7 +2773,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0276pb.mp3</guid>
       <pubDate>Mon, 04 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0276pb.mp3" type="audio/mpeg" length="4172093"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:12</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2783,7 +2783,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0277pb.mp3</guid>
       <pubDate>Tue, 05 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0277pb.mp3" type="audio/mpeg" length="5328821"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2793,7 +2793,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0278pb.mp3</guid>
       <pubDate>Wed, 06 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0278pb.mp3" type="audio/mpeg" length="5142287"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2803,7 +2803,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0279pb.mp3</guid>
       <pubDate>Thu, 07 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0279pb.mp3" type="audio/mpeg" length="4377569"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:11:46</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2813,7 +2813,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0280pb.mp3</guid>
       <pubDate>Fri, 08 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0280pb.mp3" type="audio/mpeg" length="6429578"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:17:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2823,7 +2823,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0281pb.mp3</guid>
       <pubDate>Sat, 09 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0281pb.mp3" type="audio/mpeg" length="5870935"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2833,7 +2833,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0282pb.mp3</guid>
       <pubDate>Sun, 10 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0282pb.mp3" type="audio/mpeg" length="5352764"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2843,7 +2843,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0283pb.mp3</guid>
       <pubDate>Mon, 11 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0283pb.mp3" type="audio/mpeg" length="5372708"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2853,7 +2853,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0284pb.mp3</guid>
       <pubDate>Tue, 12 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0284pb.mp3" type="audio/mpeg" length="4880374"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2863,7 +2863,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0285pb.mp3</guid>
       <pubDate>Wed, 13 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0285pb.mp3" type="audio/mpeg" length="4461886"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:00</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2873,7 +2873,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0286pb.mp3</guid>
       <pubDate>Thu, 14 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0286pb.mp3" type="audio/mpeg" length="5261117"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:13</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2883,7 +2883,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0287pb.mp3</guid>
       <pubDate>Fri, 15 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0287pb.mp3" type="audio/mpeg" length="5177079"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:59</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2893,7 +2893,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0288pb.mp3</guid>
       <pubDate>Sat, 16 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0288pb.mp3" type="audio/mpeg" length="5075825"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2903,7 +2903,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0289pb.mp3</guid>
       <pubDate>Sun, 17 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0289pb.mp3" type="audio/mpeg" length="5354692"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2913,7 +2913,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0290pb.mp3</guid>
       <pubDate>Mon, 18 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0290pb.mp3" type="audio/mpeg" length="5654653"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2923,7 +2923,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0291pb.mp3</guid>
       <pubDate>Tue, 19 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0291pb.mp3" type="audio/mpeg" length="5639762"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:15:16</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2933,7 +2933,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0292pb.mp3</guid>
       <pubDate>Wed, 20 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0292pb.mp3" type="audio/mpeg" length="5344348"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2943,7 +2943,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0293pb.mp3</guid>
       <pubDate>Thu, 21 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0293pb.mp3" type="audio/mpeg" length="5108586"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:48</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2953,7 +2953,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0294pb.mp3</guid>
       <pubDate>Fri, 22 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0294pb.mp3" type="audio/mpeg" length="5332559"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:25</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2963,7 +2963,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0295pb.mp3</guid>
       <pubDate>Sat, 23 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0295pb.mp3" type="audio/mpeg" length="5089178"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:45</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2973,7 +2973,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0296pb.mp3</guid>
       <pubDate>Sun, 24 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0296pb.mp3" type="audio/mpeg" length="4566127"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2983,7 +2983,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0297pb.mp3</guid>
       <pubDate>Mon, 25 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0297pb.mp3" type="audio/mpeg" length="4523665"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:10</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -2993,7 +2993,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0298pb.mp3</guid>
       <pubDate>Tue, 26 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0298pb.mp3" type="audio/mpeg" length="4654237"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:32</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3003,7 +3003,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0299pb.mp3</guid>
       <pubDate>Wed, 27 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0299pb.mp3" type="audio/mpeg" length="4678818"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3013,7 +3013,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0300pb.mp3</guid>
       <pubDate>Thu, 28 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0300pb.mp3" type="audio/mpeg" length="4985073"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3023,7 +3023,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0301pb.mp3</guid>
       <pubDate>Fri, 29 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0301pb.mp3" type="audio/mpeg" length="4977544"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:13:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3033,7 +3033,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0302pb.mp3</guid>
       <pubDate>Sat, 30 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0302pb.mp3" type="audio/mpeg" length="4669718"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3043,7 +3043,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0303pb.mp3</guid>
       <pubDate>Sun, 31 Oct 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0303pb.mp3" type="audio/mpeg" length="3995447"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:42</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3053,7 +3053,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0304pb.mp3</guid>
       <pubDate>Mon, 01 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0304pb.mp3" type="audio/mpeg" length="3926641"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3063,7 +3063,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0305pb.mp3</guid>
       <pubDate>Tue, 02 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0305pb.mp3" type="audio/mpeg" length="4494173"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:12:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3073,7 +3073,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0306pb.mp3</guid>
       <pubDate>Wed, 03 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0306pb.mp3" type="audio/mpeg" length="5519859"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3083,7 +3083,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0307pb.mp3</guid>
       <pubDate>Thu, 04 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0307pb.mp3" type="audio/mpeg" length="3927135"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:31</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3093,7 +3093,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0308pb.mp3</guid>
       <pubDate>Fri, 05 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0308pb.mp3" type="audio/mpeg" length="3840598"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:10:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3103,7 +3103,7 @@
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0309pb.mp3</guid>
       <pubDate>Sat, 06 Nov 2010 00:00:00 +0800</pubDate>
       <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0309pb.mp3" type="audio/mpeg" length="5347913"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <itunes:duration>00:14:28</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
@@ -3112,8 +3112,558 @@
       <link>https://archive.org/details/englishpod_all</link>
       <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0310pb.mp3</guid>
       <pubDate>Sun, 07 Nov 2010 00:00:00 +0800</pubDate>
-      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0310pb.mp3" type="audio/mpeg" length="2359296"/>
-      <itunes:duration>00:10:00</itunes:duration>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0310pb.mp3" type="audio/mpeg" length="4074128"/>
+      <itunes:duration>00:10:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0311</title>
+      <description>EnglishPod 0311 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0311pb.mp3</guid>
+      <pubDate>Mon, 08 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0311pb.mp3" type="audio/mpeg" length="4203750"/>
+      <itunes:duration>00:11:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0312</title>
+      <description>EnglishPod 0312 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0312pb.mp3</guid>
+      <pubDate>Tue, 09 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0312pb.mp3" type="audio/mpeg" length="4701857"/>
+      <itunes:duration>00:12:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0313</title>
+      <description>EnglishPod 0313 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0313pb.mp3</guid>
+      <pubDate>Wed, 10 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0313pb.mp3" type="audio/mpeg" length="3333402"/>
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0314</title>
+      <description>EnglishPod 0314 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0314pb.mp3</guid>
+      <pubDate>Thu, 11 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0314pb.mp3" type="audio/mpeg" length="4403280"/>
+      <itunes:duration>00:11:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0315</title>
+      <description>EnglishPod 0315 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0315pb.mp3</guid>
+      <pubDate>Fri, 12 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0315pb.mp3" type="audio/mpeg" length="6112327"/>
+      <itunes:duration>00:16:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0316</title>
+      <description>EnglishPod 0316 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0316pb.mp3</guid>
+      <pubDate>Sat, 13 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0316pb.mp3" type="audio/mpeg" length="3498482"/>
+      <itunes:duration>00:09:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0317</title>
+      <description>EnglishPod 0317 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0317pb.mp3</guid>
+      <pubDate>Sun, 14 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0317pb.mp3" type="audio/mpeg" length="6030961"/>
+      <itunes:duration>00:16:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0318</title>
+      <description>EnglishPod 0318 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0318pb.mp3</guid>
+      <pubDate>Mon, 15 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0318pb.mp3" type="audio/mpeg" length="4975509"/>
+      <itunes:duration>00:13:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0319</title>
+      <description>EnglishPod 0319 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0319pb.mp3</guid>
+      <pubDate>Tue, 16 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0319pb.mp3" type="audio/mpeg" length="4353774"/>
+      <itunes:duration>00:11:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0320</title>
+      <description>EnglishPod 0320 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0320pb.mp3</guid>
+      <pubDate>Wed, 17 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0320pb.mp3" type="audio/mpeg" length="6189588"/>
+      <itunes:duration>00:16:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0321</title>
+      <description>EnglishPod 0321 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0321pb.mp3</guid>
+      <pubDate>Thu, 18 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0321pb.mp3" type="audio/mpeg" length="4934445"/>
+      <itunes:duration>00:13:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0322</title>
+      <description>EnglishPod 0322 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0322pb.mp3</guid>
+      <pubDate>Fri, 19 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0322pb.mp3" type="audio/mpeg" length="4049861"/>
+      <itunes:duration>00:10:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0323</title>
+      <description>EnglishPod 0323 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0323pb.mp3</guid>
+      <pubDate>Sat, 20 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0323pb.mp3" type="audio/mpeg" length="4743389"/>
+      <itunes:duration>00:12:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0324</title>
+      <description>EnglishPod 0324 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0324pb.mp3</guid>
+      <pubDate>Sun, 21 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0324pb.mp3" type="audio/mpeg" length="5070977"/>
+      <itunes:duration>00:13:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0325</title>
+      <description>EnglishPod 0325 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0325pb.mp3</guid>
+      <pubDate>Mon, 22 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0325pb.mp3" type="audio/mpeg" length="4094529"/>
+      <itunes:duration>00:10:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0326</title>
+      <description>EnglishPod 0326 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0326pb.mp3</guid>
+      <pubDate>Tue, 23 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0326pb.mp3" type="audio/mpeg" length="5604798"/>
+      <itunes:duration>00:15:11</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0327</title>
+      <description>EnglishPod 0327 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0327pb.mp3</guid>
+      <pubDate>Wed, 24 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0327pb.mp3" type="audio/mpeg" length="4689635"/>
+      <itunes:duration>00:12:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0328</title>
+      <description>EnglishPod 0328 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0328pb.mp3</guid>
+      <pubDate>Thu, 25 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0328pb.mp3" type="audio/mpeg" length="3692816"/>
+      <itunes:duration>00:09:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0329</title>
+      <description>EnglishPod 0329 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0329pb.mp3</guid>
+      <pubDate>Fri, 26 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0329pb.mp3" type="audio/mpeg" length="4149683"/>
+      <itunes:duration>00:11:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0330</title>
+      <description>EnglishPod 0330 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0330pb.mp3</guid>
+      <pubDate>Sat, 27 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0330pb.mp3" type="audio/mpeg" length="5896494"/>
+      <itunes:duration>00:15:59</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0331</title>
+      <description>EnglishPod 0331 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0331pb.mp3</guid>
+      <pubDate>Sun, 28 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0331pb.mp3" type="audio/mpeg" length="5056101"/>
+      <itunes:duration>00:13:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0332</title>
+      <description>EnglishPod 0332 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0332pb.mp3</guid>
+      <pubDate>Mon, 29 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0332pb.mp3" type="audio/mpeg" length="5235711"/>
+      <itunes:duration>00:14:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0333</title>
+      <description>EnglishPod 0333 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0333pb.mp3</guid>
+      <pubDate>Tue, 30 Nov 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0333pb.mp3" type="audio/mpeg" length="5205606"/>
+      <itunes:duration>00:14:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0334</title>
+      <description>EnglishPod 0334 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0334pb.mp3</guid>
+      <pubDate>Wed, 01 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0334pb.mp3" type="audio/mpeg" length="4130727"/>
+      <itunes:duration>00:11:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0335</title>
+      <description>EnglishPod 0335 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0335pb.mp3</guid>
+      <pubDate>Thu, 02 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0335pb.mp3" type="audio/mpeg" length="3975711"/>
+      <itunes:duration>00:10:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0336</title>
+      <description>EnglishPod 0336 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0336pb.mp3</guid>
+      <pubDate>Fri, 03 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0336pb.mp3" type="audio/mpeg" length="4039343"/>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0337</title>
+      <description>EnglishPod 0337 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0337pb.mp3</guid>
+      <pubDate>Sat, 04 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0337pb.mp3" type="audio/mpeg" length="6923584"/>
+      <itunes:duration>00:18:50</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0338</title>
+      <description>EnglishPod 0338 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0338pb.mp3</guid>
+      <pubDate>Sun, 05 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0338pb.mp3" type="audio/mpeg" length="4135886"/>
+      <itunes:duration>00:11:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0339</title>
+      <description>EnglishPod 0339 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0339pb.mp3</guid>
+      <pubDate>Mon, 06 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0339pb.mp3" type="audio/mpeg" length="4719735"/>
+      <itunes:duration>00:12:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0340</title>
+      <description>EnglishPod 0340 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0340pb.mp3</guid>
+      <pubDate>Tue, 07 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0340pb.mp3" type="audio/mpeg" length="3662555"/>
+      <itunes:duration>00:09:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0341</title>
+      <description>EnglishPod 0341 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0341pb.mp3</guid>
+      <pubDate>Wed, 08 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0341pb.mp3" type="audio/mpeg" length="4060815"/>
+      <itunes:duration>00:10:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0342</title>
+      <description>EnglishPod 0342 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0342pb.mp3</guid>
+      <pubDate>Thu, 09 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0342pb.mp3" type="audio/mpeg" length="4735403"/>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0343</title>
+      <description>EnglishPod 0343 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0343pb.mp3</guid>
+      <pubDate>Fri, 10 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0343pb.mp3" type="audio/mpeg" length="4630703"/>
+      <itunes:duration>00:12:28</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0344</title>
+      <description>EnglishPod 0344 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0344pb.mp3</guid>
+      <pubDate>Sat, 11 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0344pb.mp3" type="audio/mpeg" length="4247172"/>
+      <itunes:duration>00:11:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0345</title>
+      <description>EnglishPod 0345 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0345pb.mp3</guid>
+      <pubDate>Sun, 12 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0345pb.mp3" type="audio/mpeg" length="3900937"/>
+      <itunes:duration>00:10:27</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0346</title>
+      <description>EnglishPod 0346 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0346pb.mp3</guid>
+      <pubDate>Mon, 13 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0346pb.mp3" type="audio/mpeg" length="4714391"/>
+      <itunes:duration>00:12:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0347</title>
+      <description>EnglishPod 0347 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0347pb.mp3</guid>
+      <pubDate>Tue, 14 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0347pb.mp3" type="audio/mpeg" length="4890893"/>
+      <itunes:duration>00:13:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0348</title>
+      <description>EnglishPod 0348 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0348pb.mp3</guid>
+      <pubDate>Wed, 15 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0348pb.mp3" type="audio/mpeg" length="4599827"/>
+      <itunes:duration>00:12:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0349</title>
+      <description>EnglishPod 0349 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0349pb.mp3</guid>
+      <pubDate>Thu, 16 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0349pb.mp3" type="audio/mpeg" length="4370051"/>
+      <itunes:duration>00:11:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0350</title>
+      <description>EnglishPod 0350 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0350pb.mp3</guid>
+      <pubDate>Fri, 17 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0350pb.mp3" type="audio/mpeg" length="4451473"/>
+      <itunes:duration>00:11:58</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0351</title>
+      <description>EnglishPod 0351 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0351pb.mp3</guid>
+      <pubDate>Sat, 18 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0351pb.mp3" type="audio/mpeg" length="4467919"/>
+      <itunes:duration>00:12:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0352</title>
+      <description>EnglishPod 0352 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0352pb.mp3</guid>
+      <pubDate>Sun, 19 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0352pb.mp3" type="audio/mpeg" length="4696139"/>
+      <itunes:duration>00:12:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0353</title>
+      <description>EnglishPod 0353 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0353pb.mp3</guid>
+      <pubDate>Mon, 20 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0353pb.mp3" type="audio/mpeg" length="7664292"/>
+      <itunes:duration>00:20:54</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0354</title>
+      <description>EnglishPod 0354 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0354pb.mp3</guid>
+      <pubDate>Tue, 21 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0354pb.mp3" type="audio/mpeg" length="5259523"/>
+      <itunes:duration>00:14:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0355</title>
+      <description>EnglishPod 0355 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0355pb.mp3</guid>
+      <pubDate>Wed, 22 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0355pb.mp3" type="audio/mpeg" length="3974132"/>
+      <itunes:duration>00:10:39</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0356</title>
+      <description>EnglishPod 0356 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0356pb.mp3</guid>
+      <pubDate>Thu, 23 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0356pb.mp3" type="audio/mpeg" length="5826270"/>
+      <itunes:duration>00:15:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0357</title>
+      <description>EnglishPod 0357 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0357pb.mp3</guid>
+      <pubDate>Fri, 24 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0357pb.mp3" type="audio/mpeg" length="4098753"/>
+      <itunes:duration>00:11:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0358</title>
+      <description>EnglishPod 0358 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0358pb.mp3</guid>
+      <pubDate>Sat, 25 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0358pb.mp3" type="audio/mpeg" length="4716422"/>
+      <itunes:duration>00:12:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0359</title>
+      <description>EnglishPod 0359 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0359pb.mp3</guid>
+      <pubDate>Sun, 26 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0359pb.mp3" type="audio/mpeg" length="4726930"/>
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0360</title>
+      <description>EnglishPod 0360 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0360pb.mp3</guid>
+      <pubDate>Mon, 27 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0360pb.mp3" type="audio/mpeg" length="5588196"/>
+      <itunes:duration>00:15:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0361</title>
+      <description>EnglishPod 0361 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0361pb.mp3</guid>
+      <pubDate>Tue, 28 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0361pb.mp3" type="audio/mpeg" length="4405464"/>
+      <itunes:duration>00:11:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0362</title>
+      <description>EnglishPod 0362 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0362pb.mp3</guid>
+      <pubDate>Wed, 29 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0362pb.mp3" type="audio/mpeg" length="4589646"/>
+      <itunes:duration>00:12:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0363</title>
+      <description>EnglishPod 0363 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0363pb.mp3</guid>
+      <pubDate>Thu, 30 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0363pb.mp3" type="audio/mpeg" length="4215360"/>
+      <itunes:duration>00:11:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0364</title>
+      <description>EnglishPod 0364 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0364pb.mp3</guid>
+      <pubDate>Fri, 31 Dec 2010 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0364pb.mp3" type="audio/mpeg" length="4731004"/>
+      <itunes:duration>00:12:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Episode 0365</title>
+      <description>EnglishPod 0365 - Dialogue Practice</description>
+      <link>https://archive.org/details/englishpod_all</link>
+      <guid>https://orangecdf.github.io/englishpod-365/audio/englishpod_0365pb.mp3</guid>
+      <pubDate>Sat, 01 Jan 2011 00:00:00 +0800</pubDate>
+      <enclosure url="https://orangecdf.github.io/englishpod-365/audio/englishpod_0365pb.mp3" type="audio/mpeg" length="4053286"/>
+      <itunes:duration>00:10:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
